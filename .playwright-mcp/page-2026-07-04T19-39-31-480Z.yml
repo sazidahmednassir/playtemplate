@@ -1,0 +1,8 @@
+- generic [active] [ref=f1e1]:
+  - heading "Sign In" [level=1] [ref=f1e2]
+  - generic [ref=f1e3]:
+    - text: Email
+    - textbox "Email" [ref=f1e4]
+    - text: Password
+    - textbox "Password" [ref=f1e5]
+    - button "Sign In" [ref=f1e6]

@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Login with valid credentials redirects to dashboard",
+    "status": "passed",
+    "file": "tests/login.spec.js",
+    "area": "Authentication",
+    "expected": "User sees dashboard after login"
+  },
+  {
+    "title": "Login with invalid credentials shows error",
+    "status": "passed",
+    "file": "tests/login.spec.js",
+    "area": "Authentication",
+    "expected": "Error message is displayed"
+  },
+  {
+    "title": "Password reset flow sends email",
+    "status": "passed",
+    "file": "tests/login.spec.js",
+    "area": "Authentication",
+    "expected": "Confirmation email is sent"
+  },
+  {
+    "title": "Navigate through main menu sections",
+    "status": "passed",
+    "file": "tests/navigation.spec.js",
+    "area": "Navigation",
+    "expected": "Each section loads correctly"
+  },
+  {
+    "title": "Create new record with valid data",
+    "status": "failed",
+    "file": "tests/records.spec.js",
+    "area": "Records",
+    "error": "TimeoutError: locator.click: Timeout 30000ms exceeded\n    at records.spec.js:42",
+    "expected": "Record is created successfully"
+  },
+  {
+    "title": "Edit existing record",
+    "status": "passed",
+    "file": "tests/records.spec.js",
+    "area": "Records",
+    "expected": "Record is updated successfully"
+  },
+  {
+    "title": "Search returns matching results",
+    "status": "passed",
+    "file": "tests/search.spec.js",
+    "area": "Search",
+    "expected": "Matching records are displayed"
+  },
+  {
+    "title": "Search with empty query shows all results",
+    "status": "skipped",
+    "file": "tests/search.spec.js",
+    "area": "Search",
+    "expected": "All records are displayed"
+  },
+  {
+    "title": "Export to CSV downloads file",
+    "status": "failed",
+    "file": "tests/export.spec.js",
+    "area": "Export",
+    "error": "AssertionError: Expected download but no file was received",
+    "expected": "CSV file is downloaded"
+  },
+  {
+    "title": "Logout clears session",
+    "status": "passed",
+    "file": "tests/login.spec.js",
+    "area": "Authentication",
+    "expected": "User is redirected to login page"
+  }
+]

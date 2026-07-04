@@ -1,0 +1,26 @@
+{
+  "name": "playwright-e2e-framework",
+  "version": "1.0.0",
+  "description": "AI-assisted Playwright E2E automation framework with 3-layer POM architecture",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test",
+    "test:serial": "npx playwright test",
+    "test:parallel": "PARALLEL=true npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "smoke": "npx playwright test --grep @smoke",
+    "regression": "npx playwright test --grep @regression",
+    "pretest": "rm -f excel/results/*.xlsx",
+    "report": "npx playwright show-report",
+    "dry-run": "npx playwright test --dry-run"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "allure-playwright": "^3.2.1"
+  },
+  "dependencies": {
+    "docx": "^9.7.1",
+    "dotenv": "^16.4.7",
+    "xlsx": "^0.18.5"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+.env
+.auth/
+test-results/
+allure-results/
+allure-report/
+excel/results/*.xlsx
+docreport/*.docx
+*.log
+.DS_Store
